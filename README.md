@@ -25,16 +25,6 @@ Some of my work there:
 
 I am targeting **backend Node.js with AI** and **full-stack with Applied AI** roles in Europe.
 
-## Featured projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [vehicle-ad-extractor](https://github.com/bervalim/vehicle-ad-extractor) | Turns a vehicle advertisement or a short vehicle search prompt into one structured JSON object, with schema validation, evaluation against fixed cases, and cost and latency tracking per call. | TypeScript, OpenAI structured output, Zod |
-| [mks-backend-challenge-ber_valim](https://github.com/bervalim/mks-backend-challenge-ber_valim) | REST API for a condominium cinema, with users, movies, genres and reservations. | NestJS, TypeORM, PostgreSQL, Jest, Docker Compose |
-| [desafio_api_Ibs_sistemas_backend](https://github.com/bervalim/desafio_api_Ibs_sistemas_backend) | REST API to manage people and their addresses. | NestJS, Prisma, PostgreSQL, JWT, Swagger |
-| [RestaurantAPI](https://github.com/bervalim/RestaurantAPI) | REST API for restaurant reservations. | Node.js, Express, TypeORM, PostgreSQL, JWT, Zod |
-| [daily-diet](https://github.com/bervalim/daily-diet) | REST API for meal tracking, with automated tests. | Fastify, Knex, SQLite, Zod, Vitest |
-
 ## Tech stack
 
 **Backend**
